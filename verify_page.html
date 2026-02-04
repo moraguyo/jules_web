@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrated Preview</title>
+    <style>
+        /* CSS from result.css */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;700&display=swap');
+        @import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+        :root { --dm-gold: #c5a059; --dm-black: #0a0a0a; --dm-white: #fcfcfc; --dm-container-max: 1200px; }
+        .dimode-theme .dimode-component.dimode-sort { margin: 0 auto !important; justify-content: center !important; display: flex; flex-direction: column; align-items: center; width: 100% !important; max-width: none !important; padding: 100px 0; position: relative; box-sizing: border-box; }
+        .dimode-theme .dimode-unit { pointer-events: auto !important; position: relative; z-index: 10; width: 100%; max-width: var(--dm-container-max); margin: 0 auto !important; }
+        .dimode-theme img { max-width: 100%; height: auto; object-fit: cover; }
+        .dm-reveal { opacity: 0; transform: translateY(40px); transition: opacity 1s cubic-bezier(0.215, 0.61, 0.355, 1), transform 1s cubic-bezier(0.215, 0.61, 0.355, 1); will-change: transform, opacity; }
+        .dm-reveal.is-visible { opacity: 1; transform: translateY(0); }
+        .dm-delay-1 { transition-delay: 0.2s; }
+        .dm-delay-2 { transition-delay: 0.4s; }
+        .dm-hero-bg { height: 100vh; min-height: 600px; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1759417831863-e6d776fa85c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1920') no-repeat center center; background-size: cover !important; padding: 0 !important; overflow: hidden; }
+        .dm-church-hero .hero-content { text-align: center; color: white; }
+        .dm-church-hero .hero-subtitle { font-family: 'Cinzel', serif; color: var(--dm-gold); text-transform: uppercase; letter-spacing: 0.4em; font-size: 1.1rem; }
+        .dm-church-hero .hero-title { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(2.5rem, 8vw, 6.5rem); line-height: 1.1; margin-top: 2rem; }
+    </style>
+</head>
+<body style="margin:0; background: #000;">
+    <div class="dimode-theme ui-sortable selected">
+        <section class="dimode-component-WIDE dm-church-hero">
+            <div class="dimode-component dm-hero-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <div class="hero-content dm-reveal is-visible">
+                        <h2 class="hero-subtitle">Timeline Archive</h2>
+                        <h1 class="hero-title">Moments of<br>100 Years</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Adding some content to check reveal -->
+        <section class="dimode-component-WIDE dm-church-intro">
+            <div class="dimode-component dm-intro-bg dimode-sort row container dm-flex-center" style="background:#fff;">
+                <div class="dimode-unit" data-type="text">
+                    <div class="intro-content">
+                        <p class="intro-label dm-reveal is-visible" style="color:#c5a059;">Our Foundation</p>
+                        <h3 class="intro-title dm-reveal is-visible" style="color:#222; font-family:'Playfair Display';">100년의 믿음.</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
