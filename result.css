@@ -1,28 +1,54 @@
-/* [Dimode 표준 규격 v2.0] 준수 스타일 시트 */
+/* [Dimode Standard Specification v2.0] Enhanced Styles */
 
-/* 1. 기본 레이아웃 및 시스템 초기화 */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;700&display=swap');
+
+:root {
+    --dm-gold: #c5a059;
+    --dm-black: #000;
+    --dm-white: #fff;
+    --dm-gray: #aaa;
+    --dm-transition: all 0.8s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
 .dimode-theme {
-    background-color: #000;
-    color: #fff;
+    background-color: var(--dm-black);
+    color: var(--dm-white);
     font-family: 'Cinzel', serif;
     overflow-x: hidden;
 }
 
-/* 섹션 공통 스타일 */
-.dimode-component-WIDE.dm-timeline-section {
+/* Image Standards */
+.dimode-theme img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover !important;
+}
+
+/* Section Common */
+.dimode-component-WIDE {
     width: 100%;
     position: relative;
 }
 
-.dimode-component.dm-timeline-bg {
+.dimode-component {
     padding: 100px 0;
-    background-color: #000;
+    background-color: var(--dm-black);
     display: flex;
     flex-direction: column;
     align-items: center;
+    box-sizing: border-box;
 }
 
-/* 정렬 최적화 (핵심 규격) */
+/* Hero Section (No vertical padding exception) */
+.dm-hero-bg {
+    padding: 0 !important;
+    height: 100vh;
+    min-height: 600px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1920') no-repeat center center;
+    background-size: cover !important;
+}
+
+/* Alignment Requirements */
 .dimode-sort.row.container.dm-flex-center {
     margin: 0 auto !important;
     justify-content: center !important;
@@ -32,151 +58,163 @@
     max-width: 1200px;
 }
 
-/* 2. 유닛 스타일 및 편집권 확보 */
+/* Unit Editability & Reveal Animation */
 .dimode-unit {
     pointer-events: auto !important;
+    position: relative;
+    z-index: 10;
     width: 100%;
-    margin-bottom: 20px;
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 0.8s ease-out;
 }
 
-.dimode-unit.reveal {
+.reveal-init {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: var(--dm-transition);
+}
+
+.reveal-active {
     opacity: 1;
     transform: translateY(0);
 }
 
-/* 3. 디자인 요소: Hero */
+/* Typography with clamp() */
 .dm-hero-title {
-    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-size: clamp(2.5rem, 8vw, 6.5rem);
     text-align: center;
-    color: #fff;
+    color: var(--dm-white);
     font-family: 'Playfair Display', serif;
     margin: 0;
     text-transform: uppercase;
+    line-height: 1.1;
 }
 
 .dm-hero-subtitle {
-    font-size: 1.2rem;
-    color: #c5a059;
-    letter-spacing: 0.3em;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: var(--dm-gold);
+    letter-spacing: 0.4em;
     text-align: center;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
-/* 4. 타임라인 로직 */
-.dm-timeline-container {
-    position: relative;
-    padding: 40px 0;
-    width: 100%;
-}
-
-.dm-timeline-line {
-    position: absolute;
-    left: 50%;
-    top: 0;
-    bottom: 0;
-    width: 2px;
-    background: linear-gradient(1800deg, transparent, #c5a059, transparent);
-    transform: translateX(-50%);
-}
-
-.dm-timeline-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    margin-bottom: 100px;
-    position: relative;
-}
-
-.dm-timeline-item:nth-child(even) {
-    flex-direction: row-reverse;
-}
-
-.dm-timeline-content {
-    width: 45%;
-    padding: 20px;
-}
-
-.dm-timeline-item:nth-child(odd) .dm-timeline-content {
-    text-align: right;
-}
-
-.dm-timeline-dot {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: 16px;
-    height: 16px;
-    background: #000;
-    border: 2px solid #c5a059;
-    border-radius: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 2;
-    box-shadow: 0 0 15px #c5a059;
-}
-
-.dm-year {
-    font-size: 3rem;
-    color: #c5a059;
-    font-weight: bold;
-    margin-bottom: 10px;
+.dm-intro-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: var(--dm-gold);
+    text-align: center;
+    margin-bottom: 30px;
 }
 
 .dm-title {
-    font-size: 1.5rem;
-    color: #fff;
-    margin-bottom: 5px;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    color: var(--dm-white);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
 }
 
 .dm-desc {
-    color: #888;
-    font-size: 0.95rem;
-    line-height: 1.6;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+    color: var(--dm-gray);
+    line-height: 1.8;
+    text-align: inherit;
 }
 
-/* 5. 비디오 섹션 */
+/* Timeline Layout (Sticky logic) */
+.dm-timeline-flex {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    width: 100%;
+    padding: 40px 0;
+}
+
+.dm-year-wrapper {
+    flex: 0 0 30%;
+    position: sticky;
+    top: 150px;
+    height: fit-content;
+}
+
+.dm-year {
+    font-size: clamp(4rem, 10vw, 8rem);
+    font-weight: 700;
+    color: rgba(197, 160, 89, 0.15); /* Semi-transparent like the reference image */
+    line-height: 1;
+    transition: var(--dm-transition);
+}
+
+.reveal-active .dm-year {
+    color: var(--dm-gold);
+}
+
+.dm-content-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.dm-image-box {
+    margin-top: 40px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.dm-image-box img {
+    width: 100%;
+    height: 450px;
+    transition: transform 1.2s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.reveal-active .dm-image-box img {
+    transform: scale(1.05);
+}
+
+/* Video Archive */
+.dm-archive-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 60px;
+    text-align: center;
+}
+
 .dm-video-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
     width: 100%;
 }
 
 .dm-video-card {
     position: relative;
-    border: 1px solid #333;
+    background: #0a0a0a;
+    border: 1px solid #222;
     overflow: hidden;
     cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.dm-video-card:hover {
+    border-color: var(--dm-gold);
 }
 
 .dm-video-thumbnail {
     width: 100%;
-    height: 250px;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-}
-
-.dm-video-card:hover .dm-video-thumbnail {
-    transform: scale(1.05);
+    height: 300px;
+    transition: var(--dm-transition);
 }
 
 .dm-video-overlay {
     position: absolute;
     top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(0,0,0,0.4);
+    background: rgba(0,0,0,0.3);
     display: flex;
     justify-content: center;
     align-items: center;
-    pointer-events: none; /* 클릭 방해 금지 */
+    pointer-events: none !important;
 }
 
 .dm-play-btn {
     width: 60px;
     height: 60px;
-    background: rgba(197, 160, 89, 0.8);
+    background: var(--dm-gold);
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -185,32 +223,45 @@
     font-size: 24px;
 }
 
-/* 6. 모바일 대응 (991px 이하) */
+.dm-video-info {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Footer */
+.dm-footer-brand {
+    font-size: 1.5rem;
+    letter-spacing: 0.3em;
+    margin-bottom: 10px;
+}
+
+/* Mobile Responsive (991px below) */
 @media (max-width: 991px) {
-    .dimode-component.dm-timeline-bg {
-        padding: 30px 15px;
+    .dimode-component {
+        padding: 30px 20px !important;
     }
 
-    .dm-timeline-line {
-        left: 20px;
+    .dm-timeline-flex {
+        flex-direction: column;
+        gap: 20px;
     }
 
-    .dm-timeline-item, .dm-timeline-item:nth-child(even) {
-        flex-direction: row;
-        justify-content: flex-start;
-        padding-left: 50px;
-    }
-
-    .dm-timeline-content {
+    .dm-year-wrapper {
+        position: relative;
+        top: 0;
         width: 100%;
-        text-align: left !important;
-    }
-
-    .dm-timeline-dot {
-        left: 20px;
     }
 
     .dm-year {
-        font-size: 2rem;
+        font-size: 5rem;
+        opacity: 0.3;
+    }
+
+    .dm-video-grid {
+        grid-template-columns: 100%;
+    }
+
+    .dm-image-box img {
+        height: 300px;
     }
 }

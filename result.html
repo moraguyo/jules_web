@@ -1,10 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centennial Timeline</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="result.css">
+</head>
+<body>
+
 <div class="dimode-theme ui-sortable selected">
     <!-- 1. Hero Section -->
     <section class="dimode-component-WIDE dm-timeline-section">
-        <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+        <div class="dimode-component dm-hero-bg dimode-sort row container dm-flex-center">
             <div class="dimode-unit" data-type="text">
-                <div class="dm-hero-subtitle">TIMELINE ARCHIVE</div>
-                <h1 class="dm-hero-title">MOMENTS OF 100 YEARS</h1>
+                <div class="dm-hero-content">
+                    <div class="dm-hero-subtitle">TIMELINE ARCHIVE</div>
+                    <h1 class="dm-hero-title">MOMENTS OF<br>100 YEARS</h1>
+                </div>
             </div>
         </div>
     </section>
@@ -13,69 +27,71 @@
     <section class="dimode-component-WIDE dm-timeline-section">
         <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
             <div class="dimode-unit" data-type="text">
-                <h2 class="dm-year" style="text-align: center;">A Century of Devotion</h2>
-                <p class="dm-desc" style="text-align: center; max-width: 700px; margin: 0 auto;">
-                    우리의 역사는 단순한 시간의 흐름이 아닌, 믿음의 여정입니다. <br>
-                    100년 전 뿌려진 씨앗이 오늘날 거대한 숲을 이루기까지의 기록을 만나보세요.
-                </p>
+                <div class="dm-intro-content">
+                    <h2 class="dm-intro-title">A Century of Devotion</h2>
+                    <p class="dm-desc">
+                        우리의 역사는 단순한 시간의 흐름이 아닌, 믿음의 여정입니다. <br>
+                        100년 전 뿌려진 씨앗이 오늘날 거대한 숲을 이루기까지의 기록을 만나보세요.
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- 3. Timeline Main Section -->
-    <section class="dimode-component-WIDE dm-timeline-section">
+    <!-- 3. Timeline Items - Separate Sections for Max Editability -->
+    <!-- Era 1952 -->
+    <section class="dimode-component-WIDE dm-timeline-item-section">
         <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
             <div class="dimode-unit" data-type="text">
-                <div class="dm-timeline-container">
-                    <div class="dm-timeline-line"></div>
-
-                    <!-- 1952 -->
-                    <div class="dm-timeline-item">
-                        <div class="dm-timeline-dot"></div>
-                        <div class="dm-timeline-content">
-                            <div class="dm-year">1952</div>
-                            <h3 class="dm-title">The Foundation</h3>
-                            <p class="dm-desc">War and Hope - The beginning of our journey in a challenging era.</p>
+                <div class="dm-timeline-flex">
+                    <div class="dm-year-wrapper">
+                        <div class="dm-year">1952</div>
+                    </div>
+                    <div class="dm-content-wrapper">
+                        <h3 class="dm-title">The Foundation</h3>
+                        <p class="dm-desc">War and Hope - The beginning of our journey in a challenging era. Faith was our only strength in rebuilding from the ashes.</p>
+                        <div class="dm-image-box">
+                            <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=800" alt="1952">
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                    <!-- 1968 -->
-                    <div class="dm-timeline-item">
-                        <div class="dm-timeline-dot"></div>
-                        <div class="dm-timeline-content">
-                            <div class="dm-year">1968</div>
-                            <h3 class="dm-title">The First Mission</h3>
-                            <p class="dm-desc">Spreading Compassion - Expanding our reach to those in need.</p>
+    <!-- Era 1984 -->
+    <section class="dimode-component-WIDE dm-timeline-item-section">
+        <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+            <div class="dimode-unit" data-type="text">
+                <div class="dm-timeline-flex">
+                    <div class="dm-year-wrapper">
+                        <div class="dm-year">1984</div>
+                    </div>
+                    <div class="dm-content-wrapper">
+                        <h3 class="dm-title">Growth and Community</h3>
+                        <p class="dm-desc">Growing Together - Strengthening our community bonds and completing the sanctuary expansion project.</p>
+                        <div class="dm-image-box">
+                            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800" alt="1984">
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                    <!-- 1984 -->
-                    <div class="dm-timeline-item">
-                        <div class="dm-timeline-dot"></div>
-                        <div class="dm-timeline-content">
-                            <div class="dm-year">1984</div>
-                            <h3 class="dm-title">Growth and Community</h3>
-                            <p class="dm-desc">Growing Together - Strengthening our community bonds and facilities.</p>
-                        </div>
+    <!-- Era 2024 -->
+    <section class="dimode-component-WIDE dm-timeline-item-section">
+        <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+            <div class="dimode-unit" data-type="text">
+                <div class="dm-timeline-flex">
+                    <div class="dm-year-wrapper">
+                        <div class="dm-year">2024</div>
                     </div>
-
-                    <!-- 2005 -->
-                    <div class="dm-timeline-item">
-                        <div class="dm-timeline-dot"></div>
-                        <div class="dm-timeline-content">
-                            <div class="dm-year">2005</div>
-                            <h3 class="dm-title">Modern Era</h3>
-                            <p class="dm-desc">Expanding Horizons - Embracing new technologies and global outreach.</p>
-                        </div>
-                    </div>
-
-                    <!-- 2024 -->
-                    <div class="dm-timeline-item">
-                        <div class="dm-timeline-dot"></div>
-                        <div class="dm-timeline-content">
-                            <div class="dm-year">2024</div>
-                            <h3 class="dm-title">The Next Century</h3>
-                            <p class="dm-desc">Continuing the Legacy - Building a sustainable future for generations.</p>
+                    <div class="dm-content-wrapper">
+                        <h3 class="dm-title">The Next Century</h3>
+                        <p class="dm-desc">Continuing the Legacy - Building a sustainable future for generations to come with our new vision for 2124.</p>
+                        <div class="dm-image-box">
+                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800" alt="2024">
                         </div>
                     </div>
                 </div>
@@ -87,23 +103,29 @@
     <section class="dimode-component-WIDE dm-timeline-section">
         <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
             <div class="dimode-unit" data-type="text">
-                <h2 class="dm-hero-title" style="font-size: 3rem; margin-bottom: 50px;">ARCHIVES IN MOTION</h2>
+                <h2 class="dm-archive-title">ARCHIVES IN MOTION</h2>
             </div>
             <div class="dimode-unit" data-type="text">
                 <div class="dm-video-grid">
+                    <!-- Video 1 -->
                     <div class="dm-video-card">
                         <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800" alt="Video 1" class="dm-video-thumbnail">
                         <div class="dm-video-overlay">
                             <div class="dm-play-btn">▶</div>
                         </div>
-                        <p class="dm-desc" style="text-align: center; margin-top: 10px;">Historical Documentary (1950s)</p>
+                        <div class="dm-video-info">
+                            <p class="dm-video-desc">Historical Documentary (1950s)</p>
+                        </div>
                     </div>
+                    <!-- Video 2 -->
                     <div class="dm-video-card">
                         <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800" alt="Video 2" class="dm-video-thumbnail">
                         <div class="dm-video-overlay">
                             <div class="dm-play-btn">▶</div>
                         </div>
-                        <p class="dm-desc" style="text-align: center; margin-top: 10px;">Centennial Interview Series</p>
+                        <div class="dm-video-info">
+                            <p class="dm-video-desc">Centennial Interview Series</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -111,35 +133,40 @@
     </section>
 
     <!-- 5. Footer Section -->
-    <section class="dimode-component-WIDE dm-timeline-section" style="border-top: 1px solid #333;">
-        <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center" style="padding: 60px 0;">
+    <section class="dimode-component-WIDE dm-footer-section">
+        <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
             <div class="dimode-unit" data-type="text">
-                <div style="text-align: center;">
-                    <h3 class="dm-year" style="font-size: 1.5rem;">CENTENNIAL</h3>
+                <div class="dm-footer-content">
+                    <h3 class="dm-footer-brand">CENTENNIAL</h3>
                     <p class="dm-desc">© 2024 Centennial Heritage Society. All rights reserved.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Intersection Observer Script -->
+    <!-- Scroll Reveal Script -->
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const observerOptions = {
-                threshold: 0.1
+                threshold: 0.15,
+                rootMargin: '0px 0px -50px 0px'
             };
 
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
-                        entry.target.classList.add('reveal');
+                        entry.target.classList.add('reveal-active');
                     }
                 });
             }, observerOptions);
 
             document.querySelectorAll('.dimode-unit').forEach(unit => {
+                unit.classList.add('reveal-init');
                 observer.observe(unit);
             });
         });
     </script>
 </div>
+
+</body>
+</html>
