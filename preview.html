@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centennial Archive Preview</title>
+    <link rel="stylesheet" href="result.css">
+    <style>
+        body { margin: 0; padding: 0; background: #000; }
+    </style>
+</head>
+<body>
+    <!-- Start of result.html content -->
+    <div class="dimode-theme ui-sortable selected">
+        <!-- 1. Hero Section -->
+        <section class="dimode-component-WIDE dm-timeline-section">
+            <div class="dimode-component dm-hero-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <div class="dm-hero-content">
+                        <div class="dm-hero-subtitle">TIMELINE ARCHIVE</div>
+                        <h1 class="dm-hero-title">MOMENTS OF<br>100 YEARS</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Intro Section -->
+        <section class="dimode-component-WIDE dm-timeline-section">
+            <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <div class="dm-intro-content">
+                        <h2 class="dm-intro-title">A Century of Devotion</h2>
+                        <p class="dm-desc" style="text-align: center;">
+                            우리의 역사는 단순한 시간의 흐름이 아닌, 믿음의 여정입니다. <br>
+                            100년 전 뿌려진 씨앗이 오늘날 거대한 숲을 이루기까지의 기록을 만나보세요.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Timeline Items -->
+        <!-- Era 1952 -->
+        <section class="dimode-component-WIDE dm-timeline-item-section">
+            <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <div class="dm-timeline-flex">
+                        <div class="dm-year-wrapper">
+                            <div class="dm-year">1952</div>
+                        </div>
+                        <div class="dm-content-wrapper">
+                            <h3 class="dm-title">The Foundation</h3>
+                            <p class="dm-desc">War and Hope - The beginning of our journey in a challenging era. Faith was our only strength in rebuilding from the ashes.</p>
+                            <div class="dm-image-box">
+                                <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=800" alt="1952">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Era 2024 -->
+        <section class="dimode-component-WIDE dm-timeline-item-section">
+            <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <div class="dm-timeline-flex">
+                        <div class="dm-year-wrapper">
+                            <div class="dm-year">2024</div>
+                        </div>
+                        <div class="dm-content-wrapper">
+                            <h3 class="dm-title">The Next Century</h3>
+                            <p class="dm-desc">Continuing the Legacy - Building a sustainable future for generations to come with our new vision for 2124.</p>
+                            <div class="dm-image-box">
+                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800" alt="2024">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Video Archive -->
+        <section class="dimode-component-WIDE dm-timeline-section">
+            <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <h2 class="dm-archive-title">ARCHIVES IN MOTION</h2>
+                </div>
+                <div class="dimode-unit" data-type="text">
+                    <div class="dm-video-grid">
+                        <div class="dm-video-card">
+                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800" alt="Video 1" class="dm-video-thumbnail">
+                            <div class="dm-video-overlay">
+                                <div class="dm-play-btn">▶</div>
+                            </div>
+                            <div class="dm-video-info">
+                                <p class="dm-video-desc">Historical Documentary (1950s)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Footer -->
+        <section class="dimode-component-WIDE dm-footer-section">
+            <div class="dimode-component dm-timeline-bg dimode-sort row container dm-flex-center">
+                <div class="dimode-unit" data-type="text">
+                    <div class="dm-footer-content" style="text-align: center;">
+                        <h3 class="dm-footer-brand">CENTENNIAL</h3>
+                        <p class="dm-desc">© 2024 Centennial Heritage Society. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) entry.target.classList.add('reveal-active');
+                    });
+                }, { threshold: 0.15 });
+
+                document.querySelectorAll('.dimode-unit').forEach(unit => {
+                    unit.classList.add('reveal-init');
+                    observer.observe(unit);
+                });
+            });
+        </script>
+    </div>
+</body>
+</html>
