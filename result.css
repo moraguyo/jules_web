@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+KR:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+/* [Dimode v2.0 Standard Rules] */
+
+:root {
+    --dm-gold: #c5a059;
+    --dm-black: #0a0a0a;
+    --dm-white: #fcfcfc;
+    --dm-container-max: 1200px;
+}
+
+/* System Layer Merged Logic (Component + Sort) */
+.dimode-theme .dimode-component.dimode-sort {
+    margin: 0 auto !important;
+    justify-content: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100% !important;
+    max-width: none !important; /* Full width for background */
+    padding: 100px 0;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Unit Constraint Rule */
+.dimode-theme .dimode-unit {
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: var(--dm-container-max);
+    margin: 0 auto !important;
+}
+
+/* Global Image Rule */
+.dimode-theme img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* 1. Hero Section */
+.dm-hero-bg {
+    height: 100vh;
+    min-height: 600px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1759417831863-e6d776fa85c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1920') no-repeat center center;
+    background-size: cover !important;
+    padding: 0 !important;
+}
+
+.dm-church-hero .hero-content { text-align: center; }
+.dm-church-hero .hero-subtitle {
+    font-family: 'Cinzel', serif;
+    color: var(--dm-gold);
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+.dm-church-hero .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 3rem;
+}
+.dm-church-hero .hero-scroll-icon { color: #fff; animation: bounce 2s infinite; }
+@keyframes bounce { 0%, 20%, 50%, 80%, 100% {transform: translateY(0);} 40% {transform: translateY(-10px);} 60% {transform: translateY(-5px);} }
+
+/* 2. Intro Section */
+.dm-intro-bg { background-color: var(--dm-white); text-align: center; }
+.dm-church-intro .intro-label { color: var(--dm-gold); text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 1.5rem; }
+.dm-church-intro .intro-title { font-family: 'Playfair Display', serif; font-size: clamp(1.875rem, 4vw, 2.5rem); color: #333; margin-bottom: 2rem; }
+.dm-church-intro .intro-description { font-family: 'Noto Sans KR', sans-serif; font-weight: 300; color: #666; line-height: 1.8; }
+
+/* 3. Timeline Items */
+.dm-timeline-bg {
+    background-color: var(--dm-black);
+    color: #fff;
+    flex-direction: row !important;
+    flex-wrap: wrap;
+}
+
+.dm-church-timeline .dimode-unit { flex: 1; min-width: 300px; }
+.dm-church-timeline .timeline-image-wrap { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; }
+.dm-church-timeline .timeline-image-wrap img { width: 100%; height: 100%; filter: grayscale(0.5); transition: 0.5s ease; }
+.dm-church-timeline:hover .timeline-image-wrap img { filter: grayscale(0); }
+.dm-church-timeline .timeline-year { display: block; font-family: 'Cinzel', serif; color: var(--dm-gold); font-size: clamp(4rem, 10vw, 8rem); line-height: 1; margin-bottom: 1rem; }
+.dm-church-timeline .timeline-title { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(1.5rem, 3vw, 2.5rem); margin-bottom: 1.5rem; }
+.dm-church-timeline .timeline-desc { font-family: 'Noto Sans KR', sans-serif; font-weight: 300; color: #ccc; line-height: 1.6; }
+.dm-church-timeline .timeline-text-wrap { padding: 0 50px; }
+
+/* Alternating */
+.timeline-item-2 .dm-timeline-bg, .timeline-item-4 .dm-timeline-bg { flex-direction: row-reverse !important; }
+
+/* Final Timeline Item */
+.dm-timeline-final {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url('https://images.unsplash.com/photo-1694878276633-dc6bcba7ee33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1920') no-repeat center center;
+    background-size: cover !important;
+    text-align: center;
+}
+.dm-church-timeline .timeline-btn { margin-top: 3rem; padding: 1rem 2.5rem; border: 1px solid var(--dm-gold); background: transparent; color: var(--dm-gold); font-family: 'Cinzel', serif; text-transform: uppercase; letter-spacing: 0.2em; cursor: pointer; transition: 0.3s; }
+.dm-church-timeline .timeline-btn:hover { background: var(--dm-gold); color: #000; }
+
+/* 4. Video Section */
+.dm-video-bg { background-color: #fff; }
+.dm-church-videos .video-header { text-align: left; width: 100%; max-width: var(--dm-container-max); margin: 0 auto 4rem; }
+.dm-church-videos .video-label { color: var(--dm-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; }
+.dm-church-videos .video-title { font-family: 'Playfair Display', serif; font-size: 2.5rem; }
+.dm-church-videos .video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; width: 100%; }
+.dm-church-videos .video-thumb { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; margin-bottom: 1.5rem; }
+.dm-church-videos .play-btn { position: absolute; bottom: 1.5rem; right: 1.5rem; background: rgba(255,255,255,0.9); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.dm-church-videos .ep-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; }
+
+/* 5. Footer Section */
+.dm-footer-bg { background-color: #1a1a1a; color: #fff; padding-bottom: 40px !important; }
+.dm-church-footer .footer-wrap { display: flex; justify-content: space-between; width: 100%; margin-bottom: 80px; }
+.dm-church-footer .brand { flex: 2; padding-right: 50px; }
+.dm-church-footer .footer-logo { font-family: 'Cinzel', serif; color: var(--dm-gold); font-size: 1.5rem; }
+.dm-church-footer h6 { color: var(--dm-gold); text-transform: uppercase; font-size: 0.75rem; margin-bottom: 1.5rem; }
+.dm-church-footer ul { list-style: none; padding: 0; }
+.dm-church-footer ul li a { color: #999; text-decoration: none; font-size: 0.875rem; }
+.dm-church-footer .footer-bottom { width: 100%; border-top: 1px solid #333; padding-top: 30px; display: flex; justify-content: space-between; font-size: 10px; color: #666; }
+
+/* [Mobile Rules] */
+@media (max-width: 991px) {
+    .dimode-theme .dimode-component.dimode-sort { padding: 60px 30px !important; }
+    .dm-church-timeline .dimode-unit { text-align: center; }
+    .dm-church-timeline .timeline-text-wrap { padding: 0; margin-top: 2rem; }
+    .dm-church-videos .video-grid { grid-template-columns: 1fr; }
+    .dm-church-footer .footer-wrap { flex-direction: column; gap: 3rem; }
+    .dm-church-footer .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+    .pc-only { display: none; }
+}
